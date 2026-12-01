@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radjaa – hope is part of the treatment</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap">
+<style>
+:root{
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#fbf6ee;--surface:#ffffff;--ink:#1d3b3a;--muted:#566b6a;--line:#e3d9c8;--soft:#f3e7d3;
+  --teal:#1f7a72;--amber:#c97a0c;--on:#ffffff;color-scheme:light;
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1f1f;--surface:#172b2a;--ink:#eef5f3;--muted:#a4bab7;--line:#2b4543;--soft:#1e3534;
+  --teal:#4fc3b6;--amber:#f2b44a;--on:#0f1f1f;color-scheme:dark;}}
+:root[data-theme="dark"]{--bg:#0f1f1f;--surface:#172b2a;--ink:#eef5f3;--muted:#a4bab7;--line:#2b4543;--soft:#1e3534;--teal:#4fc3b6;--amber:#f2b44a;--on:#0f1f1f;color-scheme:dark}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12;margin:0;letter-spacing:-.01em}
+.wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{display:flex;align-items:center;gap:10px;font-family:Fraunces,Georgia,serif;font-weight:800;font-size:1.5rem;text-decoration:none;color:inherit}
+.logo small{font-family:system-ui,sans-serif;font-weight:500;color:var(--muted);font-size:1rem}
+nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:500}
+nav a:hover{color:var(--ink)}
+@media(max-width:620px){nav a.hide{display:none}}
+.hero{padding:44px 0 70px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero svg{max-width:260px;margin:0 auto}}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem);font-weight:800}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:32em;margin:20px 0 28px}
+.btn{display:inline-block;background:var(--teal);color:var(--on);padding:14px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn:hover{opacity:.9}.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line);margin-left:8px}
+section{padding:60px 0;border-top:1px solid var(--line)}
+section>h2{font-size:clamp(1.7rem,4vw,2.5rem);margin-bottom:12px}
+.sub{color:var(--muted);max-width:40em;margin:0 0 30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card .tag{display:inline-block;font-size:.82rem;font-weight:700;color:var(--amber);margin-bottom:8px}
+.card h3{font-size:1.3rem;margin-bottom:8px}
+.card p{margin:0 0 10px;color:var(--muted)}
+details summary{cursor:pointer;font-weight:700;color:var(--teal)}
+details[open] summary{margin-bottom:8px}
+blockquote{margin:10px 0 0;padding:10px 14px;border-left:4px solid var(--amber);background:var(--soft);border-radius:0 10px 10px 0;font-style:italic}
+.note{background:var(--soft);border-radius:16px;padding:20px 22px;margin-top:26px}
+.promises{list-style:none;padding:0;margin:0 0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.promises li{border-top:4px solid var(--teal);padding-top:10px}
+.promises b{display:block}.promises span{color:var(--muted);font-size:.95rem}
+.share{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px}
+label{display:block;font-weight:600;margin:0 0 6px}
+textarea,select{width:100%;font:inherit;padding:12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);margin-bottom:16px}
+textarea{min-height:110px;resize:vertical}
+.check{display:flex;gap:10px;align-items:flex-start;margin-bottom:18px}
+.check input{width:22px;height:22px;margin-top:3px;flex:none;accent-color:var(--teal)}
+.check label{font-weight:500;margin:0}
+#out{margin-top:14px;font-weight:600;min-height:1.6em}
+.demo{color:var(--muted);font-size:.9rem}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:.92rem}
+footer b{color:var(--ink)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="#top"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34h32" stroke="#1f7a72" stroke-width="4" stroke-linecap="round"/><path d="M14 34a10 10 0 0 1 20 0z" fill="#f2b44a"/><g stroke="#f2b44a" stroke-width="3" stroke-linecap="round"><path d="M24 12v5"/><path d="M11 18l3.5 3.5"/><path d="M37 18l-3.5 3.5"/></g></svg>Radjaa <small>رجاء</small></a>
+  <nav><a class="hide" href="#stories">Stories</a><a class="hide" href="#share">Share yours</a><a href="#doctors">For doctors</a></nav>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div>
+    <h1>Hope is part of the treatment.</h1>
+    <p>Radjaa is a place where doctors speak to patients with honesty and kindness, and where real stories of recovery remind people that they should not give up.</p>
+    <a class="btn" href="#stories">Read stories of hope</a><a class="btn alt" href="#share">Share your story</a>
+  </div>
+  <svg viewBox="0 0 220 200" role="img" aria-label="A sun rising over the horizon"><circle cx="110" cy="130" r="70" fill="var(--soft)"/><path d="M50 130a60 60 0 0 1 120 0z" fill="var(--amber)"/><path d="M10 130h200" stroke="var(--teal)" stroke-width="6" stroke-linecap="round"/><g stroke="var(--amber)" stroke-width="6" stroke-linecap="round"><path d="M110 28v22"/><path d="M42 56l15 15"/><path d="M178 56l-15 15"/></g></svg>
+</div>
+
+<section id="stories">
+  <h2>Stories of recovery</h2>
+  <p class="sub">Medicine surprises us more often than people think. Each story comes with a word from a doctor. Replace these sample stories with real ones, shared with the patient’s permission.</p>
+  <div class="cards">
+    <article class="card"><span class="tag">Sample story · Oncology</span><h3>“They told me to prepare myself.”</h3><p>After months of treatment, a patient who was given little hope reached remission and returned to work.</p>
+      <details><summary>What the doctor says</summary><blockquote>Every body responds differently. Statistics describe groups, not you.</blockquote></details></article>
+    <article class="card"><span class="tag">Sample story · Rehabilitation</span><h3>“I was told I would not walk again.”</h3><p>With patient physiotherapy and a family that stayed close, a patient took their first steps after an accident.</p>
+      <details><summary>What the doctor says</summary><blockquote>Small progress is still progress. Celebrate every step.</blockquote></details></article>
+    <article class="card"><span class="tag">Sample story · Mental health</span><h3>“I thought it would never get better.”</h3><p>A patient who felt hopeless found the right treatment and support, and slowly found joy again.</p>
+      <details><summary>What the doctor says</summary><blockquote>Asking for help is a strength. Healing is possible, and you do not have to do it alone.</blockquote></details></article>
+  </div>
+  <div class="note"><b>Hope, not false promises.</b> Radjaa does not say that every illness can be cured. It shows that recovery is possible and that support matters. It does not replace your doctor, and it gives no medical advice. In an emergency, go to the nearest hospital.</div>
+</section>
+
+<section id="share">
+  <h2>Your story can help someone else</h2>
+  <p class="sub">With your permission, anonymous stories can also help us train an AI assistant that learns how to encourage patients and guide them to the right support. It is always your choice.</p>
+  <ul class="promises">
+    <li><b>You decide</b><span>Nothing is used without your clear consent.</span></li>
+    <li><b>No names</b><span>No name, phone number, ID or photo. Your story stays anonymous.</span></li>
+    <li><b>You can withdraw</b><span>Ask us at any time and your story is removed.</span></li>
+    <li><b>Only for care</b><span>Used to build supportive tools, never sold or shared with advertisers.</span></li>
+  </ul>
+  <div class="share">
+    <label for="topic">What was your experience about?</label>
+    <select id="topic"><option>Choose one</option><option>Cancer</option><option>Heart disease</option><option>Accident and rehabilitation</option><option>Mental health</option><option>Other</option></select>
+    <label for="story">Your story (do not write your name or other personal details)</label>
+    <textarea id="story" placeholder="What gave you hope?"></textarea>
+    <div class="check"><input type="checkbox" id="ok"><label for="ok">I agree that my anonymous story may be used to improve Radjaa and to train its AI assistant. I know I can withdraw this at any time.</label></div>
+    <button class="btn" id="send" disabled>Share my story</button>
+    <div id="out" role="status"></div>
+    <p class="demo">This is a demo page: nothing you type is sent or saved.</p>
+  </div>
+</section>
+
+<section id="doctors">
+  <h2>For doctors</h2>
+  <p class="sub">Verified doctors can share a story of recovery or a short word of encouragement for patients, and exchange special cases with colleagues in a private space. Patient identity is never published.</p>
+  <a class="btn" href="#top">Join as a doctor</a>
+</section>
+</main>
+
+<footer>
+  <b>Dedicated to Dr. [Name],</b> who taught me that hope can change a person’s life.<br>
+  Radjaa is a student project. It gives general encouragement only and is not medical advice.
+</footer>
+</div>
+<script>
+var ok=document.getElementById("ok"),btn=document.getElementById("send"),out=document.getElementById("out");
+ok.addEventListener("change",function(){btn.disabled=!ok.checked});
+btn.addEventListener("click",function(){
+  if(!ok.checked)return;
+  out.textContent="Thank you. In the real app, your anonymous story would now be reviewed before it is shared.";
+});
+</script>
+</body>
+</html>
